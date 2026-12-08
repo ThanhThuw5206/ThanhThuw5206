@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="160" viewBox="0 0 560 160">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0c302b"/>
+      <stop offset=".59" stop-color="#066b55"/>
+      <stop offset="1" stop-color="#123c40"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#57f1b1" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#57f1b1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="560" height="160" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="560" height="160" fill="url(#background)"/>
+    <ellipse cx="281" cy="84" rx="214" ry="120" fill="url(#glow)"/>
+    <g fill="none" stroke="#a4f8d5" stroke-opacity=".24">
+      <ellipse cx="281" cy="83" rx="194" ry="58" transform="rotate(-13 281 83)"/>
+      <ellipse cx="281" cy="83" rx="230" ry="78" transform="rotate(-13 281 83)"/>
+      <ellipse cx="281" cy="83" rx="265" ry="103" transform="rotate(-13 281 83)"/>
+    </g>
+    <g transform="translate(189 42) rotate(-8 72 43)">
+      <rect width="145" height="86" rx="14" fill="#0c4d42" stroke="#a9f8d4" stroke-width="2"/>
+      <rect x="14" y="17" width="27" height="19" rx="5" fill="#ddffb0"/>
+      <path d="M14 60h62m-62 10h43" stroke="#a9f8d4" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="105" cy="65" r="8" fill="#67e9b0"/>
+      <circle cx="117" cy="65" r="8" fill="#ddffb0" fill-opacity=".85"/>
+    </g>
+    <g transform="translate(294 41)">
+      <circle cx="42" cy="42" r="41" fill="#a5f4bc" stroke="#d0ffdc" stroke-width="2"/>
+      <circle cx="42" cy="42" r="32" fill="#d5ffb8" stroke="#5dad83" stroke-width="2"/>
+      <path d="M25 35h32m-8-8 8 8-8 8m10 6H27m8-8-8 8 8 8" fill="none" stroke="#104b3d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    </g>
+    <g fill="#b8ffd7">
+      <circle cx="116" cy="106" r="4"/>
+      <circle cx="423" cy="40" r="4"/>
+      <circle cx="461" cy="82" r="3"/>
+      <path d="M147 42h6v-6h3v6h6v3h-6v6h-3v-6h-6zm255 65h6v-6h3v6h6v3h-6v6h-3v-6h-6z"/>
+    </g>
+  </g>
+</svg>

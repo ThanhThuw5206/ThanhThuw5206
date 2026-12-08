@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="160" viewBox="0 0 560 160">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101638"/>
+      <stop offset="0.6" stop-color="#302279"/>
+      <stop offset="1" stop-color="#154675"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#8375ff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#8375ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0v22" fill="none" stroke="#c1caff" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="560" height="160" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="560" height="160" fill="url(#background)"/>
+    <ellipse cx="282" cy="90" rx="250" ry="115" fill="url(#glow)"/>
+    <rect width="560" height="160" fill="url(#grid)"/>
+    <g fill="none" stroke="#92baff" stroke-opacity=".52" stroke-width="2">
+      <path d="M0 107h109l43-40h70m-83 89 31-29h66M560 51H448l-39 36h-73m44 38h72l29 28h79"/>
+      <circle cx="101" cy="107" r="4" fill="#7c98fd" stroke="none"/>
+      <circle cx="462" cy="51" r="4" fill="#81e5ff" stroke="none"/>
+      <circle cx="411" cy="125" r="4" fill="#ad9eff" stroke="none"/>
+    </g>
+    <g transform="translate(223 21)">
+      <path d="M12 0h55l26 25v80a12 12 0 0 1-12 12H12a12 12 0 0 1-12-12V12A12 12 0 0 1 12 0Z" fill="#1e2262" stroke="#c5c6ff" stroke-width="2"/>
+      <path d="M67 0v18a7 7 0 0 0 7 7h19Z" fill="#aa9cff"/>
+      <path d="M17 36h45M17 48h34M17 60h25" stroke="#b8c1ff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M17 90c7 0 7-12 12-12s-2 17 3 17c4 0 9-7 14-7 3 0 5 3 9 3" fill="none" stroke="#82e5ff" stroke-width="2.5" stroke-linecap="round"/>
+      <g transform="translate(68 62)">
+        <rect width="54" height="54" rx="12" fill="#83e4ff" stroke="#e0faff" stroke-width="2"/>
+        <path d="M12 12h11v11H12zm19 0h11v11H31zM12 31h11v11H12zm19 0h5v5h-5zm7 7h5v5h-5zm0-7h5v5h-5z" fill="#162750"/>
+      </g>
+    </g>
+    <path d="M185 28v16m-8-8h16m186 4v12m-6-6h12" stroke="#b6ccff" stroke-linecap="round" stroke-width="2"/>
+  </g>
+</svg>
